@@ -1,0 +1,17 @@
+# conda env create -f environment.yml && conda activate vqe-bonds
+name: vqe-bonds
+channels: [conda-forge]
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - pennylane==0.45.1
+      - pennylane-lightning==0.45.0
+      - pyscf==2.15.1
+      - numpy==2.5.5
+      - scipy==1.18.1
+      - matplotlib==3.11.2
+      - pandas==3.1.2
+      - pytest==9.2.0
+      - ipykernel==7.4.0
+      - notebook
